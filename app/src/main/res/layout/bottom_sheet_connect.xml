@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/panel_bg"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CONECTAR"
+        android:textSize="12sp"
+        android:textColor="@color/text_dim"
+        android:fontFamily="monospace"
+        android:letterSpacing="0.15"
+        android:layout_marginBottom="16dp" />
+
+    <EditText
+        android:id="@+id/etIp"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="@string/hint_ip"
+        android:inputType="textUri"
+        android:fontFamily="monospace"
+        android:textColor="@color/cyan_accent"
+        android:textColorHint="@color/text_dim"
+        android:background="@color/black"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:textSize="15sp" />
+
+    <Button
+        android:id="@+id/btnConnect"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="@string/btn_connect"
+        android:textAllCaps="true"
+        android:textColor="@color/cyan_accent"
+        android:textSize="14sp"
+        android:fontFamily="monospace"
+        app:strokeColor="@color/cyan_accent"
+        app:strokeWidth="1dp"
+        app:backgroundTint="@color/panel_bg"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="16dp" />
+
+</LinearLayout>
