@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "phising"
+rootProject.name = "under_attack_phishing_android"
 include(":app")

@@ -1,4 +1,4 @@
-package com.cuarzopolar.phising
+package com.cuarzopolar.phishing
 
 import org.junit.Test
 

@@ -1,4 +1,4 @@
-package com.cuarzopolar.phising.network
+package com.cuarzopolar.phishing.network
 
 import android.util.Log
 import kotlinx.coroutines.CancellationException

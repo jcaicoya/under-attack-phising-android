@@ -1,4 +1,4 @@
-package com.cuarzopolar.phising.network
+package com.cuarzopolar.phishing.network
 
 import android.os.Build
 import android.util.Log

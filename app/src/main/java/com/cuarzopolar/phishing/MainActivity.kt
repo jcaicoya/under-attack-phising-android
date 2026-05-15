@@ -1,4 +1,4 @@
-package com.cuarzopolar.phising
+package com.cuarzopolar.phishing
 
 import android.animation.ObjectAnimator
 import android.animation.PropertyValuesHolder
@@ -16,8 +16,8 @@ import android.widget.EditText
 import androidx.activity.OnBackPressedCallback
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
-import com.cuarzopolar.phising.databinding.ActivityMainBinding
-import com.cuarzopolar.phising.network.ConnectionState
+import com.cuarzopolar.phishing.databinding.ActivityMainBinding
+import com.cuarzopolar.phishing.network.ConnectionState
 import com.google.android.material.bottomsheet.BottomSheetDialog
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
@@ -25,14 +25,14 @@ import kotlinx.coroutines.launch
 class MainActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityMainBinding
-    private var service: PhisingService? = null
+    private var service: PhishingService? = null
     private var serviceBound = false
     private var pulseAnimator: ObjectAnimator? = null
     private var baseScale = 1f
 
     private val serviceConnection = object : ServiceConnection {
         override fun onServiceConnected(name: ComponentName?, binder: IBinder?) {
-            val svc = (binder as PhisingService.LocalBinder).getService()
+            val svc = (binder as PhishingService.LocalBinder).getService()
             service = svc
             serviceBound = true
             observeConnectionState()
@@ -56,7 +56,7 @@ class MainActivity : AppCompatActivity() {
             override fun handleOnBackPressed() { /* bloqueado intencionadamente */ }
         })
 
-        val svcIntent = Intent(this, PhisingService::class.java)
+        val svcIntent = Intent(this, PhishingService::class.java)
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             startForegroundService(svcIntent)
         } else {
@@ -121,7 +121,7 @@ class MainActivity : AppCompatActivity() {
         sheet.setContentView(sheetView)
 
         val etIp = sheetView.findViewById<EditText>(R.id.etIp)
-        val prefs = getSharedPreferences("phising_prefs", Context.MODE_PRIVATE)
+        val prefs = getSharedPreferences("phishing_prefs", Context.MODE_PRIVATE)
         etIp.setText(prefs.getString("last_ip", ""))
 
         sheetView.findViewById<View>(R.id.btnConnect).setOnClickListener {

@@ -1,4 +1,4 @@
-package com.cuarzopolar.phising
+package com.cuarzopolar.phishing
 
 import android.app.Notification
 import android.app.NotificationChannel
@@ -13,22 +13,22 @@ import android.util.Log
 import androidx.core.app.ServiceCompat
 import androidx.lifecycle.LifecycleService
 import androidx.lifecycle.lifecycleScope
-import com.cuarzopolar.phising.network.ConnectionState
-import com.cuarzopolar.phising.network.UdpDiscovery
-import com.cuarzopolar.phising.network.WebSocketManager
+import com.cuarzopolar.phishing.network.ConnectionState
+import com.cuarzopolar.phishing.network.UdpDiscovery
+import com.cuarzopolar.phishing.network.WebSocketManager
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
 import org.json.JSONObject
 
-private const val TAG = "PhisingService"
-private const val CHANNEL_ID = "phising_channel"
+private const val TAG = "PhishingService"
+private const val CHANNEL_ID = "phishing_channel"
 private const val NOTIF_ID = 1
 
-class PhisingService : LifecycleService() {
+class PhishingService : LifecycleService() {
 
     inner class LocalBinder : Binder() {
-        fun getService(): PhisingService = this@PhisingService
+        fun getService(): PhishingService = this@PhishingService
     }
 
     private val binder = LocalBinder()
@@ -100,13 +100,13 @@ class PhisingService : LifecycleService() {
     }
 
     fun connect(ip: String) {
-        getSharedPreferences("phising_prefs", Context.MODE_PRIVATE)
+        getSharedPreferences("phishing_prefs", Context.MODE_PRIVATE)
             .edit().putString("last_ip", ip).apply()
         wsManager.connect(ip)
     }
 
     fun disconnect() {
-        getSharedPreferences("phising_prefs", Context.MODE_PRIVATE)
+        getSharedPreferences("phishing_prefs", Context.MODE_PRIVATE)
             .edit().remove("last_ip").apply()
         wsManager.disconnect()
     }
@@ -149,7 +149,7 @@ class PhisingService : LifecycleService() {
     private fun createNotificationChannel() {
         val nm = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
         nm.createNotificationChannel(
-            NotificationChannel(CHANNEL_ID, "Phising", NotificationManager.IMPORTANCE_LOW).apply {
+            NotificationChannel(CHANNEL_ID, "Phishing", NotificationManager.IMPORTANCE_LOW).apply {
                 setSound(null, null)
                 enableVibration(false)
                 description = "Mantiene la conexión con la consola del operador"
@@ -164,7 +164,7 @@ class PhisingService : LifecycleService() {
             PendingIntent.FLAG_IMMUTABLE
         )
         return Notification.Builder(this, CHANNEL_ID)
-            .setContentTitle("Phising")
+            .setContentTitle("Phishing")
             .setContentText(statusText)
             .setSmallIcon(android.R.drawable.ic_dialog_info)
             .setContentIntent(tapIntent)

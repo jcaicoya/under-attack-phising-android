@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Phising</string>
+    <string name="app_name">Phishing</string>
     <string name="btn_connect">CONECTAR</string>
     <string name="hint_ip">IP del servidor  (ej. 192.168.1.10)</string>
     <string name="sms_header">1 MENSAJE NUEVO</string>

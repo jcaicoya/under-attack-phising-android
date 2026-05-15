@@ -1,0 +1,11 @@
+{
+  "releases": [
+    {
+      "version": 0,
+      "commit": "ae6c624",
+      "date": "2026-05-15T18:58:03",
+      "message": "Update launcher icon: cuarzito_red foreground, dark background",
+      "apk": "under_attack_phishing_android-v00.apk"
+    }
+  ]
+}

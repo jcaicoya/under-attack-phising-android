@@ -1,4 +1,4 @@
-# NEXT_STEPS — Phising Android
+# NEXT_STEPS — Phishing Android
 
 ## Done
 - [x] Create Android Studio project (Empty Activity, Kotlin, API 26+, Compose)
@@ -10,7 +10,7 @@
 - [x] Build the SMS inbox screen (receive message from Qt, display SMS-style)
 - [x] Build the "Has sido hackeado" screen (triggered by link tap)
 - [x] Wire the protocol: link tap → send `link_tapped` signal to Qt
-- [x] End-to-end connection test with `phising-qt` — successful
+- [x] End-to-end connection test with `phishing_qt` — successful
 
 ## Pending
 
