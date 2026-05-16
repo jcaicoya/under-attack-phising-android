@@ -6,6 +6,13 @@
       "date": "2026-05-15T18:58:03",
       "message": "Update launcher icon: cuarzito_red foreground, dark background",
       "apk": "under_attack_phishing_android-v00.apk"
+    },
+    {
+      "version": 1,
+      "commit": "e940131",
+      "date": "2026-05-16T10:50:44",
+      "message": "Rename package-release.ps1 to package_release.ps1 (snake_case)",
+      "apk": "under_attack_phishing_android-v01.apk"
     }
   ]
 }
