@@ -1,17 +1,18 @@
 # NEXT_STEPS — Phishing Android
 
-## Done
-- [x] Create Android Studio project (Empty Activity, Kotlin, API 26+, Compose)
-- [x] Create `.claude/CLAUDE.md` — project context
-- [x] Create `.gitignore` — clean, no generated files
-- [x] Create `NEXT_STEPS.md` — this file
-- [x] Add WebSocket client (port 8769 via ADB tunnel, UDP fallback on 8770)
-- [x] Build the Cuarzito background (cyan palette, distinct from `permissions-android`)
-- [x] Build the SMS inbox screen (receive message from Qt, display SMS-style)
-- [x] Build the "Has sido hackeado" screen (triggered by link tap)
-- [x] Wire the protocol: link tap → send `link_tapped` signal to Qt
-- [x] End-to-end connection test with `phishing_qt` — successful
+## Hecho
 
-## Pending
+- [x] Crear proyecto Android Studio (Empty Activity, Kotlin, API 26+, Compose)
+- [x] Crear `.claude/CLAUDE.md`
+- [x] Crear `.gitignore`
+- [x] Crear `NEXT_STEPS.md`
+- [x] Añadir cliente WebSocket (puerto `8769` vía ADB tunnel, fallback UDP en `8770`)
+- [x] Crear fondo Cuarzito con paleta cian diferenciada respecto a `permission_android`
+- [x] Crear pantalla de inbox SMS
+- [x] Crear pantalla “Has sido hackeado”
+- [x] Conectar protocolo: tap en enlace -> señal `link_tapped` a Qt
+- [x] Prueba end-to-end con `phishing_qt`
 
-1. Add to Orchestrator (ADB launch, reverse tunnel port 8769, stop)
+## Pendiente
+
+- [ ] Añadir integración en Orchestrator: lanzamiento por ADB, reverse tunnel en `8769` y parada.
